@@ -18,6 +18,8 @@ html {
 
 /* Profile image hover effect */
 .profile-img {
+    
+    width: 600px;
     transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
