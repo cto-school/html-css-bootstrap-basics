@@ -1,31 +1,324 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <!--
-        The <head> section contains METADATA about the page.
-        This information is NOT displayed on the page itself.
-        It includes: title, character encoding, links to CSS, etc.
-    -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Portfolio</title>
+    <title>Comprehensive HTML Basics & Tags</title>
 </head>
 <body>
-    <!--
-        The <body> section contains all VISIBLE CONTENT.
-        Everything users see on the webpage goes here.
-    -->
 
-    <h1>Welcome to My Portfolio</h1>
-    <p>This is my first HTML page!</p>
+    <header>
+        <h1>HTML Tag jayan Reference Guide</h1>
+        <p>This page demonstrates common HTML tags with explanations. 
+           Tags are elements that define how content is displayed.</p>
+        <nav>
+            <!-- Navigation Links -->
+            <b>Quick Nav:</b> <a href="#text-formatting">Text Formatting</a> | 
+            <a href="#structure">Structure</a> | 
+            <a href="#lists">Lists</a> | 
+            <a href="#media">Media</a> | 
+            <a href="#forms">Forms</a>
+        </nav>
+    </header>
 
-    <!--
-        Key HTML Tags to Know:
-        - <h1> to <h6>: Headings (h1 is largest)
-        - <p>: Paragraph
-        - <div>: Division/container
-        - <span>: Inline container
-    -->
+    <hr>
+
+    <main>
+        <!-- SECTION: Text Formatting -->
+        <section id="text-formatting">
+            <h2>1. Text Formatting & Typography</h2>
+            <p>Tags used to format text content.</p>
+
+            <h3>Headings & Paragraphs</h3>
+            <h1>&lt;h1&gt; Largest Heading</h1>
+            <h6>&lt;h6&gt; Smallest Heading</h6>
+            <p>&lt;p&gt; This is a standard paragraph used for blocks of text.</p>
+
+            <h3>Inline Styling Tags</h3>
+            <p>
+                <b>&lt;b&gt; Bold text</b> (Stylistic)<br>
+                <strong>&lt;strong&gt; Strong text</strong> (Important semantic meaning)<br>
+                <i>&lt;i&gt; Italic text</i> (Stylistic)<br>
+                <em>&lt;em&gt; Emphasized text</em> (Semantic emphasis)<br>
+                <mark>&lt;mark&gt; Highlighted/Marked text</mark><br>
+                <small>&lt;small&gt; Smaller text</small><br>
+                This is <sub>&lt;sub&gt; subscript</sub> and this is <sup>&lt;sup&gt; superscript</sup>.<br>
+                <del>&lt;del&gt; Deleted/Strikethrough text</del><br>
+                <ins>&lt;ins&gt; Inserted/Underlined text</ins>
+            </p>
+
+            <h3>Quotations & Code</h3>
+            <blockquote>
+                &lt;blockquote&gt; This is a blockquote. It is usually indented and used for long quotations from another source.
+            </blockquote>
+            <p>Short quote: <q>&lt;q&gt; This is a short inline quote.</q></p>
+            
+            <p>Computer code:</p>
+            <pre>
+&lt;pre&gt;
+<<<<<<< HEAD
+=======
+
+&lt;/pre&gt;
+            </pre>
+            <p>Inline code: <code>&lt;code&gt; const x = 10; &lt;/code&gt;</code></p>
+            
+            <p>Abbreviation: <abbr title="HyperText Markup Language">&lt;abbr&gt; HTML (Hover me)</abbr></p>
+            <address>
+                &lt;address&gt; Written by <a href="mailto:webmaster@example.com">Master Jayan</a>.<br>
+                Visit us at: Box 564, Disneyland, USA
+            </address>
+        </section>
+
+        <hr>
+
+        <!-- SECTION: Structure -->
+        <section id="structure">
+            <h2>2. Structural & Semantic Tags</h2>
+            <p>Tags that define the layout and meaning of the page structure.</p>
+
+            <div>
+                <strong>&lt;div&gt;</strong>: A non-semantic block container. Used purely for grouping.
+            </div>
+            <br>
+            <span>
+                <strong>&lt;span&gt;</strong>: A non-semantic inline container. Used for styling parts of text.
+            </span>
+
+            <br><br>
+            
+            <article>
+                <h3>&lt;article&gt;</h3>
+                <p>Represents a self-contained composition (like a blog post).</p>
+            </article>
+
+            <aside>
+                <h3>&lt;aside&gt;</h3>
+                <p>Content indirectly related to the main content (like a sidebar).</p>
+            </aside>
+
+            <details>
+                <summary>&lt;summary&gt; Click to expand &lt;details&gt;</summary>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comprehensive HTML Basics & Tags</title>
+</head>
+<body>
+
+    <header>
+        <h1>HTML Tag Reference Guide</h1>
+        <p>This page demonstrates common HTML tags with explanations. 
+           Tags are elements that define how content is displayed.</p>
+        <nav>
+            <!-- Navigation Links -->
+            <b>Quick Nav:</b> <a href="#text-formatting">Text Formatting</a> | 
+            <a href="#structure">Structure</a> | 
+            <a href="#lists">Lists</a> | 
+            <a href="#media">Media</a> | 
+            <a href="#forms">Forms</a>
+        </nav>
+    </header>
+
+    <hr>
+
+    <main>
+        <!-- SECTION: Text Formatting -->
+        <section id="text-formatting">
+            <h2>1. Text Formatting & Typography</h2>
+            <p>Tags used to format text content.</p>
+
+            <h3>Headings & Paragraphs</h3>
+            <h1>&lt;h1&gt; Largest Heading</h1>
+            <h6>&lt;h6&gt; Smallest Heading</h6>
+            <p>&lt;p&gt; This is a standard paragraph used for blocks of text.</p>
+
+            <h3>Inline Styling Tags</h3>
+            <p>
+                <b>&lt;b&gt; Bold text</b> (Stylistic)<br>
+                <strong>&lt;strong&gt; Strong text</strong> (Important semantic meaning)<br>
+                <i>&lt;i&gt; Italic text</i> (Stylistic)<br>
+                <em>&lt;em&gt; Emphasized text</em> (Semantic emphasis)<br>
+                <mark>&lt;mark&gt; Highlighted/Marked text</mark><br>
+                <small>&lt;small&gt; Smaller text</small><br>
+                This is <sub>&lt;sub&gt; subscript</sub> and this is <sup>&lt;sup&gt; superscript</sup>.<br>
+                <del>&lt;del&gt; Deleted/Strikethrough text</del><br>
+                <ins>&lt;ins&gt; Inserted/Underlined text</ins>
+            </p>
+
+            <h3>Quotations & Code</h3>
+            <blockquote>
+                &lt;blockquote&gt; This is a blockquote. It is usually indented and used for long quotations from another source.
+            </blockquote>
+            <p>Short quote: <q>&lt;q&gt; This is a short inline quote.</q></p>
+            
+            <p>Computer code:</p>
+            <pre>
+&lt;pre&gt;
+>>>>>>> afa3c87f95df6dd443507e991563abfafcf053f0
+  The pre tag preserves   spaces
+      and line breaks.
+&lt;/pre&gt;
+            </pre>
+            <p>Inline code: <code>&lt;code&gt; const x = 10; &lt;/code&gt;</code></p>
+            
+            <p>Abbreviation: <abbr title="HyperText Markup Language">&lt;abbr&gt; HTML (Hover me)</abbr></p>
+            <address>
+                &lt;address&gt; Written by <a href="mailto:webmaster@example.com">Master Jayan</a>.<br>
+                Visit us at: Box 564, Disneyland, USA
+            </address>
+        </section>
+
+        <hr>
+
+        <!-- SECTION: Structure -->
+        <section id="structure">
+            <h2>2. Structural & Semantic Tags</h2>
+            <p>Tags that define the layout and meaning of the page structure.</p>
+
+            <div>
+                <strong>&lt;div&gt;</strong>: A non-semantic block container. Used purely for grouping.
+            </div>
+            <br>
+            <span>
+                <strong>&lt;span&gt;</strong>: A non-semantic inline container. Used for styling parts of text.
+            </span>
+
+            <br><br>
+            
+            <article>
+                <h3>&lt;article&gt;</h3>
+                <p>Represents a self-contained composition (like a blog post).</p>
+            </article>
+
+            <aside>
+                <h3>&lt;aside&gt;</h3>
+                <p>Content indirectly related to the main content (like a sidebar).</p>
+            </aside>
+
+            <details>
+                <summary>&lt;summary&gt; Click to expand &lt;details&gt;</summary>
+                <p>This content is hidden until you click the summary.</p>
+            </details>
+        </section>
+
+        <hr>
+
+        <!-- SECTION: Lists -->
+        <section id="lists">
+            <h2>3. Lists</h2>
+            
+            <h3>Unordered List (&lt;ul&gt;)</h3>
+            <ul>
+                <li>&lt;li&gt; Item A</li>
+                <li>&lt;li&gt; Item B</li>
+            </ul>
+
+            <h3>Ordered List (&lt;ol&gt;)</h3>
+            <ol type="I"> <!-- Type attribute changes numbering style -->
+                <li>&lt;li&gt; Step 1</li>
+                <li>&lt;li&gt; Step 2</li>
+            </ol>
+
+            <h3>Description List (&lt;dl&gt;)</h3>
+            <dl>
+                <dt>&lt;dt&gt; Term</dt>
+                <dd>&lt;dd&gt; Description of the term.</dd>
+                <dt>&lt;dt&gt; HTML</dt>
+                <dd>&lt;dd&gt; HyperText Markup Language.</dd>
+            </dl>
+        </section>
+
+        <hr>
+
+        <!-- SECTION: Media -->
+        <section id="media">
+            <h2>4. Media & Embedded Content</h2>
+            
+            <h3>Images</h3>
+            <img src="https://via.placeholder.com/150" alt="Placeholder Description">
+            <p>Includes &lt;img&gt; with <code>src</code> and <code>alt</code> attributes.</p>
+
+            <h3>Figures</h3>
+            <figure>
+                <img src="https://via.placeholder.com/100" alt="Chart">
+                <figcaption>&lt;figcaption&gt; Caption for the figure.</figcaption>
+            </figure>
+
+            <h3>Audio (Controls)</h3>
+            <audio controls>
+                <source src="audio.mp3" type="audio/mpeg">
+                Your browser does not support the audio element. (&lt;audio&gt;)
+            </audio>
+
+            <h3>Video (Controls)</h3>
+            <!-- Using a small placeholder size -->
+            <video width="320" height="240" controls>
+                <source src="movie.mp4" type="video/mp4">
+                Your browser does not support the video element. (&lt;video&gt;)
+            </video>
+
+            <h3>Iframe (Embedded Page)</h3>
+            <iframe src="about:blank" width="200" height="100" title="Iframe Example"></iframe>
+            <p>&lt;iframe&gt; embeds another HTML page.</p>
+        </section>
+
+        <hr>
+
+        <!-- SECTION: Forms -->
+        <section id="forms">
+            <h2>5. Forms & Inputs</h2>
+            <form action="#">
+                <fieldset>
+                    <legend>&lt;legend&gt; Personal Info (&lt;fieldset&gt; group)</legend>
+                    
+                    <label for="text">Text:</label>
+                    <input type="text" id="text" placeholder="Standard text"><br><br>
+
+                    <label for="pass">Password:</label>
+                    <input type="password" id="pass" value="secret"><br><br>
+
+                    <label>Radio Buttons:</label>
+                    <input type="radio" name="choice" id="opt1"> <label for="opt1">Option 1</label>
+                    <input type="radio" name="choice" id="opt2"> <label for="opt2">Option 2</label><br><br>
+
+                    <label>Checkboxes:</label>
+                    <input type="checkbox" id="check1"> <label for="check1">Check me</label><br><br>
+                </fieldset>
+                
+                <br>
+
+                <fieldset>
+                    <legend>Advanced Inputs</legend>
+                    
+                    <label for="date">Date:</label>
+                    <input type="date" id="date"><br><br>
+
+                    <label for="color">Color Picker:</label>
+                    <input type="color" id="color"><br><br>
+
+                    <label for="range">Range/Slider:</label>
+                    <input type="range" id="range" min="0" max="100"><br><br>
+
+                    <label for="file">File Upload:</label>
+                    <input type="file" id="file"><br><br>
+                </fieldset>
+
+                <br>
+                <button type="reset">Reset Form</button>
+                <button type="submit">Submit Form</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <hr>
+        <p>&lt;footer&gt; section. &copy; 2025 Master Jayan. All rights reserved.</p>
+    </footer>
 
 </body>
 </html>
